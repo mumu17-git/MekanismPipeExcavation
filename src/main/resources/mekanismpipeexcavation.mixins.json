@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.mumu17.mekanismpipeexcavation.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "mekanismpipeexcavation.refmap.json",
+  "mixins": [
+    "BlockTransmitterMixin"
+  ],
+  "client": [
+  ]
+}
